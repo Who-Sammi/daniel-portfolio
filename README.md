@@ -1,6 +1,6 @@
 # Akky Daniel Photography Editing Portfolio
 
-Responsive, buildless HTML portfolio for Akky Daniel (u/Akky_Move_9018).
+Responsive, dark-theme, buildless HTML portfolio for Akky Daniel (u/Akky_Move_9018).
 It is designed for GitHub Pages, served from the root of the main branch.
 
 ## Update the portfolio
@@ -16,7 +16,12 @@ No external dependencies, tracking scripts or backend are required.
 
 Photos are stored locally as optimized WebP files. Each original is available under the [Unsplash License](https://unsplash.com/license).
 
-- Portrait: [Houcine Ncib](https://unsplash.com/photos/selective-focus-photography-of-woman-resting-head-on-right-hand-QkJNoImzhuk)
+- Hero portrait: [Houcine Ncib](https://unsplash.com/photos/selective-focus-photography-of-woman-resting-head-on-right-hand-QkJNoImzhuk)
+- Studio headshot: [Esther Masscheleyn](https://unsplash.com/photos/a-man-standing-in-front-of-a-black-background-YZ_tIQod17A)
 - Restoration: [Annie Spratt](https://unsplash.com/photos/a-black-and-white-photo-of-a-man-and-a-woman-Q_PXz7iq-Dc)
 - Product: [Kadarius Seegars](https://unsplash.com/photos/amber-glass-bottle-on-wooden-pedestal-Mxy5gokl8mE)
 - Wedding: [Micah & Sammie Chaffin](https://unsplash.com/photos/a-bride-and-groom-standing-on-a-grassy-hill-ipT_602ZLS8)
+
+## Typography
+
+Manrope is embedded in index.html under the SIL Open Font License 1.1; the license is included in an HTML comment. The new studio headshot is embedded as optimized WebP.
