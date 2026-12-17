@@ -19,9 +19,9 @@ Photos are stored locally as optimized WebP files. Each original is available un
 - Hero portrait: [Houcine Ncib](https://unsplash.com/photos/selective-focus-photography-of-woman-resting-head-on-right-hand-QkJNoImzhuk)
 - Studio headshot: [Esther Masscheleyn](https://unsplash.com/photos/a-man-standing-in-front-of-a-black-background-YZ_tIQod17A)
 - Restoration: [Annie Spratt](https://unsplash.com/photos/a-black-and-white-photo-of-a-man-and-a-woman-Q_PXz7iq-Dc)
-- Product: [Kadarius Seegars](https://unsplash.com/photos/amber-glass-bottle-on-wooden-pedestal-Mxy5gokl8mE)
+- Product: [Dhanashree Chavan](https://unsplash.com/photos/a-bottle-of-perfume-sitting-on-top-of-a-table-AlZJ9ZmCyrQ)
 - Wedding: [Micah & Sammie Chaffin](https://unsplash.com/photos/a-bride-and-groom-standing-on-a-grassy-hill-ipT_602ZLS8)
 
 ## Typography
 
-Manrope is embedded in index.html under the SIL Open Font License 1.1; the license is included in an HTML comment. The new studio headshot is embedded as optimized WebP.
+Manrope is embedded in index.html under the SIL Open Font License 1.1; the license is included in an HTML comment. The studio headshot and dark-background product photograph are embedded as optimized WebP.
