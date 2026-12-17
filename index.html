@@ -20,6 +20,7 @@ section{padding:88px 0}.section-head{display:flex;align-items:flex-end;justify-c
 @media(max-width:760px){.wrap{width:calc(100% - 36px)}nav{min-height:69px}.nav-links{display:none}.menu{display:block}.nav-cta{display:none}.nav-links.open{position:absolute;left:0;right:0;top:69px;display:flex;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);padding:7px 18px 16px;border-bottom:1px solid var(--line)}.nav-links.open a{padding:13px 7px;border-bottom:1px solid var(--line);font-size:15px}.hero-grid{grid-template-columns:1fr;gap:29px}.hero h1{font-size:clamp(53px,12vw,75px);margin-bottom:18px}.kicker{margin-bottom:14px}.hero p.intro{margin:0 0 24px}.hero-meta{margin-top:15px}.compare{aspect-ratio:1.32}.image-note{font-size:11px}.band .wrap{justify-content:flex-start;gap:10px 22px}.band span{font-size:12px}.band{padding:16px 0}section{padding:62px 0}.section-head{align-items:flex-start;flex-direction:column;gap:15px;margin-bottom:25px}.gallery{gap:27px 13px}.project-description{display:block}.project h3{font-size:17px}.project .category{text-align:left;display:block;font-size:10px;margin-top:2px}.project p{font-size:13px}.reddit{grid-template-columns:1fr;gap:18px;padding:20px;margin-top:35px}.reddit .btn{justify-self:start}.service-grid{grid-template-columns:repeat(2,1fr);gap:0 20px}.services{padding:58px 0}.service{padding:20px 0}.service h3{font-size:17px}.service p{font-size:14px}.process .wrap,.contact .wrap{grid-template-columns:1fr;gap:25px}.process-intro p{margin-bottom:0}.contact{padding:58px 0}.contact-side{justify-self:start}.footer-content{flex-wrap:wrap;justify-content:flex-start}.footer-content .brand{margin-right:auto}}
 @media(max-width:375px){.gallery,.service-grid{grid-template-columns:1fr}.actions{flex-direction:column}.btn{width:100%}.contact-side{width:100%}.footer-content{gap:13px}.image-note span:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.compare img{object-position:50% 36%}.project[data-type="retouch"] img{object-position:50% 33%}.project[data-type="restore"] img{object-position:50% 40%}.photo-credits{display:inline-block;margin-top:6px}.photo-credits a{text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -45,30 +46,30 @@ section{padding:88px 0}.section-head{display:flex;align-items:flex-end;justify-c
 </div>
 <div class="hero-visual">
 <div class="compare" id="compare">
-<img class="after" src="assets/portrait.webp" alt="Illustrative portrait with enhanced lighting and color" fetchpriority="high">
-<img class="before" src="assets/portrait.webp" alt="" aria-hidden="true">
-<span class="comparison-label left">Before</span><span class="comparison-label right">After</span>
+<img class="after" src="assets/portrait.webp?v=2" alt="Stock portrait of a woman with a color and lighting treatment" fetchpriority="high">
+<img class="before" src="assets/portrait.webp?v=2" alt="" aria-hidden="true">
+<span class="comparison-label left">Before (simulated)</span><span class="comparison-label right">After</span>
 <span class="split-line"></span><span class="handle" aria-hidden="true">‹›</span>
-<input type="range" min="0" max="100" value="45" aria-label="Slide to compare illustrative before and after color treatment">
+<input type="range" min="0" max="100" value="45" aria-label="Slide to compare simulated before and after color treatment on a stock photograph">
 </div>
-<div class="image-note"><span>Interactive color & light demonstration</span><span>Drag to compare · Sample imagery</span></div>
+<div class="image-note"><span>Simulated color & light demonstration</span><span>Drag to compare · Stock photo</span></div>
 </div>
 </div>
 </section>
 <div class="band"><div class="wrap"><span><i class="dot"></i>Photo restoration</span><span><i class="dot"></i>Natural retouching</span><span><i class="dot"></i>Object & background removal</span><span><i class="dot"></i>Family & memorial edits</span></div></div>
 <section id="work">
 <div class="wrap">
-<div class="section-head"><div><p class="kicker">Portfolio</p><h2>Every detail matters.</h2></div><p>Explore the types of transformations I offer, from subtle refinements to carefully crafted composites.</p></div>
+<div class="section-head"><div><p class="kicker">Portfolio</p><h2>Every detail matters.</h2></div><p>Explore the editing services I offer, from subtle refinements to carefully crafted composites.</p></div>
 <div class="filters" aria-label="Filter portfolio samples">
-<button class="filter" data-category="all" aria-pressed="true">All work</button><button class="filter" data-category="retouch" aria-pressed="false">Retouching</button><button class="filter" data-category="restore" aria-pressed="false">Restoration</button><button class="filter" data-category="commercial" aria-pressed="false">Commercial</button><button class="filter" data-category="family" aria-pressed="false">Family & wedding</button>
+<button class="filter" data-category="all" aria-pressed="true">All examples</button><button class="filter" data-category="retouch" aria-pressed="false">Retouching</button><button class="filter" data-category="restore" aria-pressed="false">Restoration</button><button class="filter" data-category="commercial" aria-pressed="false">Commercial</button><button class="filter" data-category="family" aria-pressed="false">Family & wedding</button>
 </div>
 <div class="gallery">
-<article class="project" data-type="retouch"><div class="project-photo"><img src="assets/portrait.webp" alt="Editorial close-up portrait in warm directional light" loading="lazy"></div><div class="project-description"><h3>Natural portrait retouching</h3><span class="category">Portraits</span></div><p>Thoughtful skin cleanup, lighting and color correction without losing the details that make you, you.</p></article>
-<article class="project" data-type="restore"><div class="project-photo"><img src="assets/restoration.webp" alt="Vintage black-and-white portrait of an illustrative couple" loading="lazy"></div><div class="project-description"><h3>Old photographs, preserved</h3><span class="category">Restoration</span></div><p>Repair faded prints, scratches and imperfections, with careful attention to the original image.</p></article>
-<article class="project" data-type="commercial"><div class="project-photo"><img src="assets/product.webp" alt="Amber perfume bottle against a sunlit studio background" loading="lazy"></div><div class="project-description"><h3>Product & creative imagery</h3><span class="category">Commercial</span></div><p>Clean backgrounds, refined colors and eye-catching compositions for your brand or product.</p></article>
-<article class="project" data-type="family"><div class="project-photo"><img src="assets/wedding.webp" alt="Illustrative couple in wedding attire in a mountain meadow" loading="lazy"></div><div class="project-description"><h3>Meaningful family moments</h3><span class="category">Family & wedding</span></div><p>From removing distractions to meaningful memorial composites, keep the focus on the people you love.</p></article>
+<article class="project" data-type="retouch"><div class="project-photo"><img src="assets/portrait.webp?v=2" alt="Natural portrait of a woman resting her head on her hand" loading="lazy"></div><div class="project-description"><h3>Natural portrait retouching</h3><span class="category">Portraits</span></div><p>Thoughtful skin cleanup, lighting and color correction without losing the details that make you, you.</p></article>
+<article class="project" data-type="restore"><div class="project-photo"><img src="assets/restoration.webp?v=2" alt="Vintage black-and-white photograph of a couple outdoors" loading="lazy"></div><div class="project-description"><h3>Old photographs, preserved</h3><span class="category">Restoration</span></div><p>Repair faded prints, scratches and imperfections, with careful attention to the original image.</p></article>
+<article class="project" data-type="commercial"><div class="project-photo"><img src="assets/product.webp?v=2" alt="Amber dropper bottle on a wooden pedestal with shadows" loading="lazy"></div><div class="project-description"><h3>Product & creative imagery</h3><span class="category">Commercial</span></div><p>Clean backgrounds, refined colors and eye-catching compositions for your brand or product.</p></article>
+<article class="project" data-type="family"><div class="project-photo"><img src="assets/wedding.webp?v=2" alt="Bride and groom in a green mountain landscape" loading="lazy"></div><div class="project-description"><h3>Meaningful family moments</h3><span class="category">Family & wedding</span></div><p>From removing distractions to meaningful memorial composites, keep the focus on the people you love.</p></article>
 </div>
-<p class="demo-note">The images above are illustrative, AI-generated service examples, not past client photographs. Visit my Reddit profile to see my submitted edits.</p>
+<p class="demo-note">These are stock photographs from Unsplash illustrating the types of editing I offer, not past client work. The comparison above uses a simulated color treatment. Visit my Reddit profile to see my actual submissions.<br><span class="photo-credits">Photography: <a href="https://unsplash.com/photos/QkJNoImzhuk" target="_blank" rel="noopener">Houcine Ncib</a>, <a href="https://unsplash.com/photos/Q_PXz7iq-Dc" target="_blank" rel="noopener">Annie Spratt</a>, <a href="https://unsplash.com/photos/Mxy5gokl8mE" target="_blank" rel="noopener">Kadarius Seegars</a> and <a href="https://unsplash.com/photos/ipT_602ZLS8" target="_blank" rel="noopener">Micah &amp; Sammie Chaffin</a>.</span></p>
 <aside class="reddit"><div><div class="reddit-top"><span class="reddit-logo" aria-hidden="true">r/</span><h3>See my actual editing submissions</h3></div><p>I share work in r/PhotoshopRequest. Explore my account for real editing requests, submissions and recent conversations.</p></div><a class="btn light" href="https://www.reddit.com/user/Akky_Move_9018/" target="_blank" rel="noopener">View Reddit profile</a></aside>
 </div>
 </section>
